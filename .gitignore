@@ -37,6 +37,10 @@ android/build/
 /build/
 /coverage/
 
+# Release binaries (kept locally in _output/)
+_output/*.apk
+_output/*.aab
+
 # Symbolication related
 app.*.symbols
 

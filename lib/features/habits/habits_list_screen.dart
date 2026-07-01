@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../core/widgets/app_gradient_background.dart';
 import '../../core/utils/icon_utils.dart';
 import '../../data/models/habit.dart';
 import '../../domain/schedule_evaluator.dart';
@@ -18,9 +19,8 @@ class HabitsListScreen extends ConsumerWidget {
     final state = ref.watch(habitListNotifierProvider);
 
     return Scaffold(
-      appBar: AppBar(
-        title: const Text('Habits'),
-      ),
+      backgroundColor: Colors.transparent,
+      appBar: const BrandedAppBar(title: 'Habits'),
       body: state.isLoading
           ? const Center(child: CircularProgressIndicator())
           : state.habits.isEmpty

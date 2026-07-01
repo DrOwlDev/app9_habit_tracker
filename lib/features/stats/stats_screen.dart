@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../core/widgets/app_gradient_background.dart';
 import '../../core/utils/icon_utils.dart';
 import '../../providers/habit_providers.dart';
 
@@ -14,14 +15,14 @@ class StatsScreen extends ConsumerWidget {
 
     if (state.isLoading) {
       return const Scaffold(
+        backgroundColor: Colors.transparent,
         body: Center(child: CircularProgressIndicator()),
       );
     }
 
     return Scaffold(
-      appBar: AppBar(
-        title: const Text('Stats'),
-      ),
+      backgroundColor: Colors.transparent,
+      appBar: const BrandedAppBar(title: 'Stats'),
       body: state.habits.isEmpty
           ? Center(
               child: Column(

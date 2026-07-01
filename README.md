@@ -13,7 +13,7 @@ Offline-first habit tracker built with Flutter. Track daily habits, build streak
 ## Package
 
 - **Android ID:** `dev.drowl.app9`
-- **Version:** 1.1.0+2
+- **Version:** 1.2.0+3
 
 ## Build
 

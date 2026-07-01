@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import 'core/theme/app_theme.dart';
+import 'core/widgets/app_gradient_background.dart';
 import 'features/habits/habits_list_screen.dart';
 import 'features/home/home_screen.dart';
 import 'features/stats/stats_screen.dart';
@@ -39,21 +40,24 @@ class _HabitTrackerAppState extends State<HabitTrackerApp> {
       title: 'Habit Streak',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.light(),
-      home: Scaffold(
-        body: IndexedStack(
-          index: _selectedIndex,
-          children: const [
-            HomeScreen(),
-            HabitsListScreen(),
-            StatsScreen(),
-          ],
-        ),
-        bottomNavigationBar: NavigationBar(
-          selectedIndex: _selectedIndex,
-          onDestinationSelected: (index) {
-            setState(() => _selectedIndex = index);
-          },
-          destinations: _destinations,
+      home: AppGradientBackground(
+        child: Scaffold(
+          backgroundColor: Colors.transparent,
+          body: IndexedStack(
+            index: _selectedIndex,
+            children: const [
+              HomeScreen(),
+              HabitsListScreen(),
+              StatsScreen(),
+            ],
+          ),
+          bottomNavigationBar: NavigationBar(
+            selectedIndex: _selectedIndex,
+            onDestinationSelected: (index) {
+              setState(() => _selectedIndex = index);
+            },
+            destinations: _destinations,
+          ),
         ),
       ),
     );

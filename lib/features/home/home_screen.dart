@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../core/widgets/app_gradient_background.dart';
 import '../../core/utils/date_utils.dart';
 import '../../data/models/habit.dart';
 import '../../providers/habit_providers.dart';
@@ -22,10 +23,8 @@ class HomeScreen extends ConsumerWidget {
     final progress = totalCount == 0 ? 0.0 : completedCount / totalCount;
 
     return Scaffold(
-      appBar: AppBar(
-        title: const Text('Today'),
-        centerTitle: false,
-      ),
+      backgroundColor: Colors.transparent,
+      appBar: const BrandedAppBar(title: 'Today'),
       body: state.isLoading
           ? const Center(child: CircularProgressIndicator())
           : todayHabits.isEmpty

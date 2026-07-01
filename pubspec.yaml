@@ -2,7 +2,7 @@ name: app9_habit_tracker
 description: "Habit Streak — offline habit tracker with streaks, counters, and flexible schedules."
 publish_to: 'none'
 
-version: 1.1.0+2
+version: 1.2.0+3
 
 environment:
   sdk: ^3.12.1
@@ -40,13 +40,13 @@ flutter_launcher_icons:
   android: true
   ios: true
   image_path: assets/app_icon.png
-  adaptive_icon_background: "#5B4FCF"
+  adaptive_icon_background: "#7C4DFF"
   adaptive_icon_foreground: assets/app_icon.png
   web:
     generate: true
     image_path: assets/app_icon.png
-    background_color: "#5B4FCF"
-    theme_color: "#5B4FCF"
+    background_color: "#7C4DFF"
+    theme_color: "#3D5AFE"
   windows:
     generate: true
     image_path: assets/app_icon.png
